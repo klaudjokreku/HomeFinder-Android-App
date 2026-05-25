@@ -1,0 +1,5 @@
+com.example.homefinder:string/app_name = 0x7f020000
+com.example.homefinder:style/AppTheme = 0x7f030000
+com.example.homefinder:color/primary_dark = 0x7f010002
+com.example.homefinder:color/primary = 0x7f010001
+com.example.homefinder:color/background = 0x7f010000

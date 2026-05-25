@@ -1,0 +1,62 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.homefinder.app-mergeDebugResources-2:/values/values.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\USER\\Downloads\\HomeFinder-Android-App\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "3,1,2",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "105,16,58",
+                        "endColumns": "44,41,46",
+                        "endOffsets": "145,53,100"
+                    },
+                    "to": {
+                        "startLines": "2,3,4",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,100,142",
+                        "endColumns": "44,41,46",
+                        "endOffsets": "95,137,184"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\USER\\Downloads\\HomeFinder-Android-App\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endLines": "5",
+                        "endColumns": "12",
+                        "endOffsets": "294"
+                    },
+                    "to": {
+                        "startLines": "6",
+                        "startColumns": "4",
+                        "startOffsets": "237",
+                        "endLines": "10",
+                        "endColumns": "12",
+                        "endOffsets": "515"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\USER\\Downloads\\HomeFinder-Android-App\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endColumns": "47",
+                        "endOffsets": "59"
+                    },
+                    "to": {
+                        "startLines": "5",
+                        "startColumns": "4",
+                        "startOffsets": "189",
+                        "endColumns": "47",
+                        "endOffsets": "232"
+                    }
+                }
+            ]
+        }
+    ]
+}
